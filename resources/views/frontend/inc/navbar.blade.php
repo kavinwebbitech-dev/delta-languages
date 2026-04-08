@@ -92,13 +92,13 @@
 
                             <ul class="main-menu__list">
 
-                                <li>
+                                <li class="{{ request()->routeIs('home') ? 'current' : '' }}">
                                     <a href="{{ route('home') }}">
                                         {{ __('general.menu1') }}
                                     </a>
                                 </li>
 
-                                <li>
+                                <li class="{{ request()->routeIs('about') ? 'current' : '' }}">
                                     <a href="{{ route('about') }}">
                                         {{ __('general.menu2') }}
                                     </a>
@@ -111,13 +111,13 @@
                                     </a>
 
                                     <ul class="shadow-box">
-                                        <li>
+                                        <li class="{{ request()->routeIs('customer') ? 'current' : '' }}">
                                             <a href="{{ route('customer') }}">
                                                 {{ __('general.customer') }}
                                                 <i class="fas fa-chevron-right sub-arrow"></i>
                                             </a>
                                         </li>
-                                        <li>
+                                        <li class="{{ request()->routeIs('supplier') ? 'current' : '' }}">
                                             <a href="{{ route('supplier') }}">
                                                 {{ __('general.supplier') }}
                                                 <i class="fas fa-chevron-right sub-arrow"></i>
@@ -127,13 +127,13 @@
                                 </li>
 
 
-                                <li>
+                                <li class="{{ request()->routeIs('why-us') ? 'current' : '' }}" >
                                     <a href="{{ route('why-us') }}">
                                         {{ __('general.why_us') }}
                                     </a>
                                 </li>
 
-                                <li>
+                                <li class="{{ request()->routeIs('contact') ? 'current' : '' }}">
                                     <a href="{{ route('contact') }}">
                                         {{ __('general.menu10') }}
                                     </a>
